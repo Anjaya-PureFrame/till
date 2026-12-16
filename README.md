@@ -1,2 +1,2 @@
 # Journal-Learned-Today
-Jurnal pribadi mengenai proggres kemajuan project
+Catatn terkait perkembangan dan apa aja yang telah selesai di kerjakan
