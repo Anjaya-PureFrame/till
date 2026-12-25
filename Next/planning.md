@@ -1,1 +1,1 @@
-
+- perombakan branding anjaya pure frame dan java keymond : jadinya membuat struktur yang terpisah dan tidak campur aduk branding 1 sama lain dan juga merombak keseluruhan tapi ga semua website portofolio
